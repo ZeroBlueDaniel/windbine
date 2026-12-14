@@ -1,8 +1,8 @@
-# Generating Electricity
+# 1. Generating Electricity
 
-## Wind energy
+## 1.1 Wind energy
 
-There are two different kinds of wind generators: **VAWT** and **HAWT**. This **projects uses the** **VAWT**, because it is better suited for a ground nearer climate station.
+There are two different kinds of wind generators: **VAWT** and **HAWT**. This **projects uses VAWT**, because it is better suited for a ground nearer climate station. 
 
 Here is a comparising between those two:
 
@@ -19,21 +19,25 @@ It is also importand to use the right motor as a generator.
 
 ## Motors and Generators
 
-There are many different kinds of motors that can be used as a generator.
+There are many different kinds of motors, but all of them can be used as a generator.
 
-What kinds of motors there are and why the following motor suits the best, see here: [Choosing a generator](Hardware\Generators\generators.md)
+![Overview](..\image\hardware\motor_overview.png)
 
-## Solar energy
+[Figure 1] Classification of common electric generators (1)
 
-# Choosing the right Controller
+Which motor suits best and why, see: [Choosing a generator](C:\Users\danie\Desktop\Projekte\Windbine\windbine\Hardware\Generators\generators.md)
+
+## 1.2 Solar energy
+
+
+
+# 2. Choosing the right Controller
 
 There are many different µC out there. Many with their own pros and cons.
 
 For this project it necessary to choose the controller on two things: Power usage and communication distance.
 
-## ESP32
-
-
+## 2.1 ESP32
 
 what I use some specs and calcs
 
@@ -43,7 +47,9 @@ test how far I can communicate with the pi and measure it
 
 ### idk what else
 
-# Building the PCB
+
+
+# 3. Building the PCB
 
 The PCB shall be capable of storing the generated elecricty into some Li-Ion Cells and power all other components. Therefore it is necessary to first know what the Inputs and Outpus are. It shall also be waterproof. This could be achived by either 3d printing a waterproof housing or using one of BOPLAs housing.
 
