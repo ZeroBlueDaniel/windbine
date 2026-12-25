@@ -2,7 +2,7 @@
 
 ## 1.1 Wind energy
 
-There are two different kinds of wind generators: **VAWT** and **HAWT**. This **projects uses VAWT**, because it is better suited for a ground nearer climate station. 
+There are two different kinds of wind generators: **VAWT** and **HAWT**. This **projects uses VAWT**, because it is better suited for a ground nearer climate station.
 
 Here is a comparising between those two:
 
@@ -21,15 +21,15 @@ It is also importand to use the right motor as a generator.
 
 There are many different kinds of motors, but all of them can be used as a generator.
 
-![Overview](..\image\hardware\motor_overview.png)
+![Motor types](..\\..\image\hardware\motor_types.png)
 
-[Figure 1] Classification of common electric generators (1)
+[Figure 1] Classification of common electric generators
+
+Even though the classification is for large wind turbines, the classes are still the same. 
 
 Which motor suits best and why, see: [Choosing a generator](C:\Users\danie\Desktop\Projekte\Windbine\windbine\Hardware\Generators\generators.md)
 
 ## 1.2 Solar energy
-
-
 
 # 2. Choosing the right Controller
 
@@ -46,8 +46,6 @@ what I use some specs and calcs
 test how far I can communicate with the pi and measure it
 
 ### idk what else
-
-
 
 # 3. Building the PCB
 
